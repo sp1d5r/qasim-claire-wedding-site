@@ -19,24 +19,40 @@
   letter-spacing: -0.02em;
 }
 
-.venue-card {
+.venue-content {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  align-items: start;
   margin: 0 0 5rem;
   padding-bottom: 3rem;
   border-bottom: 1px solid var(--color-border);
+}
+
+.venue-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--color-border);
+}
+
+.venue-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 
 .venue-name {
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 600;
   letter-spacing: -0.02em;
-  margin-bottom: 0.75rem;
 }
 
 .venue-address {
   font-size: 1rem;
   line-height: 1.6;
   color: var(--color-muted);
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.75rem;
 }
 
 .event-button {
@@ -111,6 +127,54 @@
   transform: scale(1.4);
 }
 
+.photo-grid {
+  position: relative;
+  margin: 6rem 0;
+  min-height: 500px;
+}
+
+.photo-large {
+  position: relative;
+  width: 65%;
+  z-index: 1;
+}
+
+.photo-large img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 12px rgba(26, 26, 26, 0.08);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.photo-large:hover img {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(26, 26, 26, 0.12);
+}
+
+.photo-small {
+  position: absolute;
+  right: 0;
+  bottom: -3rem;
+  width: 45%;
+  z-index: 2;
+}
+
+.photo-small img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 8px 24px rgba(26, 26, 26, 0.12);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.photo-small:hover img {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(26, 26, 26, 0.16);
+}
+
 .timeline-time {
   font-size: 0.875rem;
   font-weight: 600;
@@ -147,8 +211,32 @@
     padding: 4rem 1.5rem;
   }
 
+  .venue-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .venue-image {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
   .timeline-item-card {
     padding: 1.25rem 0 1.25rem 1.5rem;
+  }
+
+  .photo-grid {
+    min-height: 400px;
+    margin: 4rem 0;
+  }
+
+  .photo-large {
+    width: 70%;
+  }
+
+  .photo-small {
+    width: 55%;
+    bottom: -2rem;
   }
 }
 
@@ -161,11 +249,33 @@
     margin-bottom: 3rem;
   }
 
+  .venue-content {
+    gap: 1.5rem;
+  }
+
+  .venue-image {
+    max-width: 100%;
+  }
+
   .timeline-section h2 {
     margin-bottom: 2rem;
   }
 
   .timeline-item-card {
     padding: 1rem 0 1rem 1.25rem;
+  }
+
+  .photo-grid {
+    margin: 3rem 0;
+    min-height: 350px;
+  }
+
+  .photo-large {
+    width: 75%;
+  }
+
+  .photo-small {
+    width: 60%;
+    bottom: -1.5rem;
   }
 }

@@ -17,29 +17,25 @@ const Story = () => {
     <section className="story" id="story" ref={ref}>
       <div className="story-container">
         <motion.div
-          className="story-header"
-          initial={{ opacity: 0, y: 50 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8 }}
-        >
-          <h2>{welcomeContent.title}</h2>
-          <div className="section-divider">
-            <span className="divider-line"></span>
-            <span className="divider-ornament">❋</span>
-            <span className="divider-line"></span>
-          </div>
-          <p className="story-intro">
-            {welcomeContent.subtitle}
-          </p>
-        </motion.div>
-
-        <motion.div
-          className="welcome-message"
+          className="welcome-content"
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <p>{welcomeContent.message}</p>
+          <div className="welcome-image">
+            <img src="/wedding-photo.webp" alt="Claire and Tom" />
+          </div>
+          <div className="welcome-text">
+            <div className="story-header">
+              <h2>{welcomeContent.title}</h2>
+              <p className="story-intro">
+                {welcomeContent.subtitle}
+              </p>
+            </div>
+            <div className="welcome-message">
+              <p>{welcomeContent.message}</p>
+            </div>
+          </div>
         </motion.div>
       </div>
     </section>

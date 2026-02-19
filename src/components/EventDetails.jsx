@@ -7,6 +7,9 @@ const EventDetails = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
+  const photoRef = useRef(null);
+  const photosInView = useInView(photoRef, { once: true, margin: '-50px' });
+
   const venue = {
     name: 'Lusty Glaze Beach',
     address: 'Lusty Glaze Road, Newquay, Cornwall TR7 3AE',
@@ -73,30 +76,66 @@ const EventDetails = () => {
         </motion.div>
 
         <motion.div
-          className="venue-card"
+          className="venue-content"
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          <h3 className="venue-name">{venue.name}</h3>
-          <p className="venue-address">{venue.address}</p>
-          <motion.a
-            href="https://www.google.com/maps/place/Lusty+Glaze+Beach/@50.4209,-5.0786,17z"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="event-button"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            View Map
-          </motion.a>
+          <div className="venue-image">
+            <img src="/venue-picture.webp" alt="Lusty Glaze Beach" />
+          </div>
+          <div className="venue-card">
+            <h3 className="venue-name">{venue.name}</h3>
+            <p className="venue-address">{venue.address}</p>
+            <motion.a
+              href="https://www.google.com/maps/place/Lusty+Glaze+Beach/@50.4209,-5.0786,17z"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="event-button"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              View Map
+            </motion.a>
+          </div>
         </motion.div>
+
+        <div className="photo-grid" ref={photoRef}>
+          <motion.div
+            className="photo-large"
+            initial={{ opacity: 0, x: -120, scale: 0.9, rotate: -3 }}
+            animate={photosInView ? { opacity: 1, x: 0, scale: 1, rotate: 0 } : {}}
+            transition={{
+              duration: 1,
+              delay: 0.2,
+              type: "spring",
+              stiffness: 80,
+              damping: 15
+            }}
+          >
+            <img src="/timeline-1.webp" alt="Wedding celebration" />
+          </motion.div>
+          <motion.div
+            className="photo-small"
+            initial={{ opacity: 0, x: 120, y: 60, scale: 0.85, rotate: 3 }}
+            animate={photosInView ? { opacity: 1, x: 0, y: 0, scale: 1, rotate: 0 } : {}}
+            transition={{
+              duration: 1,
+              delay: 0.4,
+              type: "spring",
+              stiffness: 80,
+              damping: 15
+            }}
+          >
+            <img src="/timeline-2.webp" alt="Special moments" />
+          </motion.div>
+        </div>
 
         <motion.div
           className="timeline-section"
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, delay: 0.3 }}
+          transition={{ duration: 0.6, delay: 0.4 }}
         >
           <h2>On the Day</h2>
           <div className="timeline-grid">
@@ -106,7 +145,7 @@ const EventDetails = () => {
                 className="timeline-item-card"
                 initial={{ opacity: 0, y: 30 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: 0.4 + index * 0.1 }}
+                transition={{ duration: 0.5, delay: 0.5 + index * 0.1 }}
               >
                 <div className="timeline-time">{item.time}</div>
                 <div className="timeline-dot-divider"></div>
