@@ -1,0 +1,218 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 0, 0, 0.01) 2px,
+      rgba(0, 0, 0, 0.01) 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 0, 0, 0.01) 2px,
+      rgba(0, 0, 0, 0.01) 4px
+    );
+  opacity: 0.5;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 2rem;
+  max-width: 900px;
+}
+
+.hero-date {
+  font-size: 0.9rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  color: var(--color-gray-dark);
+}
+
+.hero-names {
+  font-size: clamp(3rem, 10vw, 7rem);
+  font-weight: 300;
+  margin-bottom: 2rem;
+  letter-spacing: 3px;
+  line-height: 1.1;
+}
+
+.ampersand {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 300;
+  margin: 0 1rem;
+  font-size: 1.1em;
+}
+
+.hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+.divider-line {
+  width: 60px;
+  height: 1px;
+  background-color: var(--color-black);
+}
+
+.divider-ornament {
+  font-size: 1.2rem;
+  color: var(--color-black);
+}
+
+.hero-wedding-date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem 0;
+  font-family: var(--font-serif);
+}
+
+.date-number {
+  font-size: 6rem;
+  font-weight: 300;
+  line-height: 1;
+  border-right: 2px solid var(--color-black);
+  padding-right: 2rem;
+}
+
+.date-details {
+  text-align: left;
+}
+
+.date-month {
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+.date-year {
+  font-size: 1.5rem;
+  color: var(--color-gray-dark);
+  letter-spacing: 3px;
+}
+
+.hero-location {
+  font-size: 1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-gray-dark);
+  margin-top: 2rem;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.scroll-line {
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, var(--color-black), transparent);
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+.scroll-text {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+@keyframes scrollPulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(10px);
+  }
+}
+
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image: radial-gradient(circle at 1px 1px, var(--color-black) 1px, transparent 0);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .hero-names {
+    font-size: clamp(2.5rem, 12vw, 5rem);
+  }
+
+  .date-number {
+    font-size: 4rem;
+    padding-right: 1.5rem;
+  }
+
+  .date-month {
+    font-size: 1.5rem;
+  }
+
+  .date-year {
+    font-size: 1.2rem;
+  }
+
+  .hero-wedding-date {
+    gap: 1.5rem;
+  }
+
+  .ampersand {
+    margin: 0 0.5rem;
+  }
+
+  .scroll-indicator {
+    bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content {
+    padding: 1rem;
+  }
+
+  .date-number {
+    font-size: 3rem;
+    padding-right: 1rem;
+  }
+
+  .date-month {
+    font-size: 1.2rem;
+  }
+
+  .hero-location {
+    font-size: 0.85rem;
+  }
+}
