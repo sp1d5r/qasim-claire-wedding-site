@@ -27,25 +27,18 @@ const Hero = () => {
 
   return (
     <section className="hero" id="home">
-      <div className="hero-overlay"></div>
       <motion.div
         className="hero-content"
         variants={staggerContainer}
         initial="hidden"
         animate="visible"
       >
-        <motion.div className="hero-date" variants={fadeInUp}>
-          Are Getting Married!
-        </motion.div>
-
         <motion.h1 className="hero-names" variants={fadeInUp}>
           Claire <span className="ampersand">&</span> Tom
         </motion.h1>
 
-        <motion.div className="hero-divider" variants={fadeInUp}>
-          <span className="divider-line"></span>
-          <span className="divider-ornament">✦</span>
-          <span className="divider-line"></span>
+        <motion.div className="hero-date" variants={fadeInUp}>
+          Are Getting Married!
         </motion.div>
 
         <motion.div className="hero-wedding-date" variants={fadeInUp}>
@@ -59,14 +52,17 @@ const Hero = () => {
         <motion.div className="hero-location" variants={fadeInUp}>
           Lusty Glaze Beach, Newquay, Cornwall
         </motion.div>
-
-        <motion.div className="scroll-indicator" variants={fadeInUp}>
-          <div className="scroll-line"></div>
-          <div className="scroll-text">Scroll</div>
-        </motion.div>
       </motion.div>
 
-      <div className="hero-pattern"></div>
+      <motion.div
+        className="scroll-indicator"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 1, duration: 0.6 }}
+      >
+        <div className="scroll-line"></div>
+        <div className="scroll-text">Scroll</div>
+      </motion.div>
     </section>
   );
 };

@@ -1,221 +1,61 @@
 .story {
-  padding: 8rem 2rem;
-  background-color: var(--color-gray-light);
-  position: relative;
+  padding: 6rem 2rem;
+  background-color: var(--color-bg);
 }
 
 .story-container {
-  max-width: 1200px;
+  max-width: 800px;
   margin: 0 auto;
 }
 
 .story-header {
-  text-align: center;
-  margin-bottom: 6rem;
+  margin-bottom: 3rem;
 }
 
 .story-header h2 {
-  font-size: clamp(2.5rem, 6vw, 4rem);
-  margin-bottom: 2rem;
-  font-weight: 300;
-  letter-spacing: 2px;
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
 .section-divider {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5rem;
-  margin: 2rem 0;
-}
-
-.section-divider .divider-line {
-  width: 50px;
-  height: 1px;
-  background-color: var(--color-black);
-}
-
-.section-divider .divider-ornament {
-  font-size: 1rem;
-  color: var(--color-black);
+  display: none;
 }
 
 .story-intro {
-  font-size: 1.1rem;
-  color: var(--color-gray-dark);
-  max-width: 600px;
-  margin: 2rem auto 0;
-  line-height: 1.8;
-  font-style: italic;
+  font-size: 1.125rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+  margin-top: 1rem;
 }
 
 .welcome-message {
-  text-align: center;
-  max-width: 700px;
-  margin: 3rem auto;
-  padding: 3rem;
-  background-color: var(--color-white);
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin: 2rem 0;
 }
 
 .welcome-message p {
-  font-size: 1.3rem;
-  line-height: 2;
-  color: var(--color-gray-dark);
-  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--color-fg);
 }
 
-.story-timeline {
-  position: relative;
-  padding: 2rem 0;
-}
-
-.story-timeline::before {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: 0;
-  bottom: 0;
-  width: 2px;
-  background: linear-gradient(to bottom,
-    transparent,
-    var(--color-black) 10%,
-    var(--color-black) 90%,
-    transparent
-  );
-  transform: translateX(-50%);
-}
-
-.timeline-item {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  gap: 3rem;
-  margin-bottom: 4rem;
-  position: relative;
-}
-
-.timeline-item:nth-child(odd) .timeline-content {
-  grid-column: 1;
-  text-align: right;
-}
-
-.timeline-item:nth-child(even) .timeline-content {
-  grid-column: 3;
-  text-align: left;
-}
-
-.timeline-marker {
-  grid-column: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 2;
-}
-
-.timeline-dot {
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background-color: var(--color-white);
-  border: 3px solid var(--color-black);
-  box-shadow: 0 0 0 8px var(--color-gray-light);
-}
-
-.timeline-content {
-  padding: 2rem;
-  background-color: var(--color-white);
-  border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.timeline-content:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
-}
-
-.timeline-year {
-  font-family: var(--font-serif);
-  font-size: 2.5rem;
-  font-weight: 300;
-  margin-bottom: 0.5rem;
-  color: var(--color-black);
-}
-
-.timeline-title {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  font-weight: 500;
-  letter-spacing: 1px;
-}
-
-.timeline-description {
-  font-size: 1rem;
-  line-height: 1.8;
-  color: var(--color-gray-dark);
-}
-
-@media (max-width: 968px) {
+@media (max-width: 768px) {
   .story {
-    padding: 6rem 1.5rem;
-  }
-
-  .story-timeline::before {
-    left: 30px;
-  }
-
-  .timeline-item {
-    grid-template-columns: auto 1fr;
-    gap: 2rem;
-  }
-
-  .timeline-item:nth-child(odd) .timeline-content,
-  .timeline-item:nth-child(even) .timeline-content {
-    grid-column: 2;
-    text-align: left;
-  }
-
-  .timeline-marker {
-    grid-column: 1;
-  }
-
-  .timeline-content {
-    padding: 1.5rem;
-  }
-
-  .timeline-year {
-    font-size: 2rem;
-  }
-
-  .timeline-title {
-    font-size: 1.3rem;
+    padding: 4rem 1.5rem;
   }
 }
 
 @media (max-width: 480px) {
   .story {
-    padding: 4rem 1rem;
-  }
-
-  .story-header {
-    margin-bottom: 4rem;
+    padding: 3rem 1rem;
   }
 
   .story-intro {
     font-size: 1rem;
   }
 
-  .timeline-item {
-    gap: 1rem;
-    margin-bottom: 3rem;
-  }
-
-  .timeline-content {
-    padding: 1.25rem;
-  }
-
-  .timeline-year {
-    font-size: 1.8rem;
+  .welcome-message p {
+    font-size: 1rem;
   }
 }

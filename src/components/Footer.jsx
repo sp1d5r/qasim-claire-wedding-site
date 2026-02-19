@@ -19,7 +19,6 @@ const Footer = () => {
             <span className="divider-line"></span>
           </div>
           <div className="footer-date">November 26th, 2026</div>
-          <div className="footer-hashtag">#ClaireAndTom2026</div>
         </motion.div>
 
         <div className="footer-bottom">

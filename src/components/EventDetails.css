@@ -1,328 +1,171 @@
 .event-details {
-  padding: 8rem 2rem;
-  background-color: var(--color-white);
-  position: relative;
+  padding: 6rem 2rem;
+  background-color: var(--color-bg);
 }
 
 .details-container {
-  max-width: 1200px;
+  max-width: 800px;
   margin: 0 auto;
 }
 
 .details-header {
-  text-align: center;
-  margin-bottom: 5rem;
+  margin-bottom: 4rem;
 }
 
 .details-header h2 {
-  font-size: clamp(2.5rem, 6vw, 4rem);
-  margin-bottom: 2rem;
-  font-weight: 300;
-  letter-spacing: 2px;
-}
-
-.details-intro {
-  font-size: 1.1rem;
-  color: var(--color-gray-dark);
-  max-width: 600px;
-  margin: 2rem auto 0;
-  line-height: 1.8;
-  font-style: italic;
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
 .venue-card {
-  max-width: 600px;
-  margin: 3rem auto 5rem;
-  text-align: center;
-  background-color: var(--color-gray-light);
-  padding: 3rem;
-  border: 1px solid rgba(0, 0, 0, 0.05);
+  margin: 0 0 5rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .venue-name {
-  font-size: 2.5rem;
-  font-weight: 400;
-  letter-spacing: 2px;
-  margin-bottom: 1.5rem;
-  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
 }
 
 .venue-address {
-  font-size: 1.1rem;
-  line-height: 1.8;
-  color: var(--color-gray-dark);
-  margin-bottom: 2rem;
-}
-
-.timeline-section {
-  margin-top: 6rem;
-}
-
-.timeline-section h2 {
-  font-size: clamp(2.5rem, 6vw, 4rem);
-  margin-bottom: 3rem;
-  font-weight: 300;
-  letter-spacing: 2px;
-  text-align: center;
-}
-
-.timeline-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-  margin-top: 3rem;
-}
-
-.timeline-item-card {
-  background-color: var(--color-white);
-  padding: 2rem;
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  transition: all 0.3s ease;
-  text-align: center;
-}
-
-.timeline-item-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-}
-
-.timeline-time {
-  font-family: var(--font-serif);
-  font-size: 1.8rem;
-  font-weight: 400;
-  margin-bottom: 0.5rem;
-  color: var(--color-black);
-}
-
-.timeline-dot-divider {
-  width: 8px;
-  height: 8px;
-  background-color: var(--color-black);
-  border-radius: 50%;
-  margin: 1rem auto;
-}
-
-.timeline-item-title {
-  font-size: 1.3rem;
-  font-weight: 500;
-  letter-spacing: 1px;
-  margin-bottom: 1rem;
-  text-transform: uppercase;
-}
-
-.timeline-item-description {
-  font-size: 0.95rem;
-  line-height: 1.7;
-  color: var(--color-gray-dark);
-}
-
-.events-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-  gap: 3rem;
-  margin-bottom: 5rem;
-}
-
-.event-card {
-  background-color: var(--color-gray-light);
-  padding: 3rem;
-  text-align: center;
-  border: 1px solid rgba(0, 0, 0, 0.05);
-  transition: all 0.4s ease;
-  position: relative;
-  overflow: hidden;
-}
-
-.event-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, transparent, var(--color-black), transparent);
-  transform: scaleX(0);
-  transition: transform 0.4s ease;
-}
-
-.event-card:hover::before {
-  transform: scaleX(1);
-}
-
-.event-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-}
-
-.event-icon {
-  font-size: 3rem;
-  margin-bottom: 1.5rem;
-  color: var(--color-black);
-}
-
-.event-title {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  font-weight: 400;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.event-time {
-  font-size: 1.5rem;
-  font-family: var(--font-serif);
-  margin-bottom: 2rem;
-  color: var(--color-gray-dark);
-}
-
-.event-location {
-  margin-bottom: 1.5rem;
-}
-
-.location-name {
-  font-size: 1.2rem;
-  font-weight: 500;
-  margin-bottom: 0.5rem;
-  letter-spacing: 1px;
-}
-
-.location-address {
-  font-size: 0.95rem;
-  color: var(--color-gray-dark);
-  line-height: 1.6;
-}
-
-.event-description {
   font-size: 1rem;
-  line-height: 1.8;
-  color: var(--color-gray-dark);
-  margin-bottom: 2rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+  margin-bottom: 1.5rem;
 }
 
 .event-button {
-  padding: 1rem 2.5rem;
-  background-color: var(--color-black);
-  color: var(--color-white);
-  font-size: 0.9rem;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-fg);
+  color: var(--color-bg);
+  font-size: 0.875rem;
+  letter-spacing: 0.01em;
   font-weight: 500;
-  transition: all 0.3s ease;
+  border: 1px solid var(--color-fg);
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .event-button:hover {
-  background-color: var(--color-gray-dark);
-  letter-spacing: 3px;
+  background-color: transparent;
+  color: var(--color-fg);
 }
 
-.dress-code {
-  background: linear-gradient(135deg, var(--color-black) 0%, var(--color-gray-dark) 100%);
-  color: var(--color-white);
-  padding: 4rem 3rem;
-  text-align: center;
+.timeline-section {
+  margin-top: 3rem;
+}
+
+.timeline-section h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 3rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.timeline-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
   position: relative;
-  overflow: hidden;
 }
 
-.dress-code::before {
+.timeline-grid::before {
   content: '';
   position: absolute;
-  top: 0;
   left: 0;
-  right: 0;
+  top: 0;
   bottom: 0;
-  background-image:
-    repeating-linear-gradient(
-      45deg,
-      transparent,
-      transparent 20px,
-      rgba(255, 255, 255, 0.02) 20px,
-      rgba(255, 255, 255, 0.02) 40px
-    );
-  pointer-events: none;
+  width: 1px;
+  background-color: var(--color-border);
 }
 
-.dress-code-content {
+.timeline-item-card {
+  padding: 1.5rem 0 1.5rem 2rem;
   position: relative;
-  z-index: 1;
+  border-left: 1px solid transparent;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.dress-code h3 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  font-weight: 400;
-  letter-spacing: 3px;
-  text-transform: uppercase;
+.timeline-item-card::before {
+  content: '';
+  position: absolute;
+  left: -4px;
+  top: 2rem;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-fg);
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.dress-code p {
-  font-family: var(--font-serif);
-  font-size: 2.5rem;
-  margin-bottom: 1.5rem;
-  font-style: italic;
+.timeline-item-card:hover {
+  border-left-color: var(--color-fg);
 }
 
-.dress-code-description {
-  max-width: 700px;
-  margin: 0 auto;
-  font-size: 1rem;
-  line-height: 1.8;
-  opacity: 0.9;
+.timeline-item-card:hover::before {
+  transform: scale(1.4);
 }
 
-@media (max-width: 968px) {
+.timeline-time {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--color-fg);
+  letter-spacing: 0.01em;
+}
+
+.timeline-dot-divider {
+  display: none;
+}
+
+.timeline-item-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-item-description {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.section-divider,
+.divider-line,
+.divider-ornament {
+  display: none;
+}
+
+@media (max-width: 768px) {
   .event-details {
-    padding: 6rem 1.5rem;
+    padding: 4rem 1.5rem;
   }
 
-  .events-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
-  .event-card {
-    padding: 2.5rem;
-  }
-
-  .dress-code {
-    padding: 3rem 2rem;
+  .timeline-item-card {
+    padding: 1.25rem 0 1.25rem 1.5rem;
   }
 }
 
 @media (max-width: 480px) {
   .event-details {
-    padding: 4rem 1rem;
+    padding: 3rem 1rem;
   }
 
   .details-header {
     margin-bottom: 3rem;
   }
 
-  .events-grid {
-    gap: 1.5rem;
+  .timeline-section h2 {
+    margin-bottom: 2rem;
   }
 
-  .event-card {
-    padding: 2rem 1.5rem;
-  }
-
-  .event-title {
-    font-size: 1.5rem;
-  }
-
-  .event-time {
-    font-size: 1.3rem;
-  }
-
-  .dress-code {
-    padding: 2.5rem 1.5rem;
-  }
-
-  .dress-code h3 {
-    font-size: 1.5rem;
-  }
-
-  .dress-code p {
-    font-size: 2rem;
+  .timeline-item-card {
+    padding: 1rem 0 1rem 1.25rem;
   }
 }

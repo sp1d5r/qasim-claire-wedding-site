@@ -1,118 +1,76 @@
 .footer {
-  background: linear-gradient(135deg, var(--color-black) 0%, var(--color-gray-dark) 100%);
-  color: var(--color-white);
-  padding: 4rem 2rem 2rem;
-  position: relative;
-  overflow: hidden;
-}
-
-.footer::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-image:
-    repeating-linear-gradient(
-      45deg,
-      transparent,
-      transparent 20px,
-      rgba(255, 255, 255, 0.02) 20px,
-      rgba(255, 255, 255, 0.02) 40px
-    );
-  pointer-events: none;
+  background-color: var(--color-fg);
+  color: var(--color-bg);
+  padding: 3rem 2rem 2rem;
 }
 
 .footer-container {
-  max-width: 1200px;
+  max-width: 800px;
   margin: 0 auto;
-  position: relative;
-  z-index: 1;
 }
 
 .footer-content {
   text-align: center;
-  padding: 3rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem 0;
+  border-bottom: 1px solid rgba(250, 250, 250, 0.15);
 }
 
 .footer-names {
-  font-family: var(--font-serif);
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 300;
-  letter-spacing: 3px;
-  margin-bottom: 2rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
 }
 
 .footer-divider {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5rem;
-  margin: 2rem 0;
-}
-
-.footer-divider .divider-line {
-  width: 50px;
-  height: 1px;
-  background-color: var(--color-white);
-  opacity: 0.5;
-}
-
-.footer-divider .divider-ornament {
-  font-size: 1rem;
-  opacity: 0.7;
+  display: none;
 }
 
 .footer-date {
-  font-family: var(--font-serif);
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  opacity: 0.9;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  opacity: 0.8;
 }
 
 .footer-hashtag {
-  font-size: 1rem;
-  letter-spacing: 2px;
-  opacity: 0.7;
-  font-weight: 300;
+  font-size: 0.875rem;
+  letter-spacing: 0.01em;
+  opacity: 0.6;
+  font-weight: 400;
 }
 
 .footer-bottom {
-  padding: 2rem 0 1rem;
+  padding: 1.5rem 0 0.5rem;
   text-align: center;
-  font-size: 0.9rem;
-  opacity: 0.6;
+  font-size: 0.875rem;
+  opacity: 0.5;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
 }
 
 .footer-love {
-  font-style: italic;
-  font-size: 0.85rem;
+  font-size: 0.8125rem;
+  opacity: 0.7;
 }
 
 @media (max-width: 768px) {
   .footer {
-    padding: 3rem 1.5rem 1.5rem;
+    padding: 2.5rem 1.5rem 1.5rem;
   }
 
   .footer-content {
-    padding: 2rem 0;
+    padding: 1.5rem 0;
   }
+}
 
-  .footer-names {
-    font-size: clamp(1.5rem, 8vw, 2.5rem);
-  }
-
-  .footer-date {
-    font-size: 1.2rem;
+@media (max-width: 480px) {
+  .footer {
+    padding: 2rem 1rem 1rem;
   }
 
   .footer-bottom {
-    padding: 1.5rem 0 1rem;
-    font-size: 0.85rem;
+    padding: 1.25rem 0 0.5rem;
+    font-size: 0.8125rem;
   }
 }
