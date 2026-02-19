@@ -1,12 +1,13 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'framer-motion';
+import QRCode from 'react-qr-code';
 import './FAQ.css';
 
 const FAQ = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
-  const [openIndex, setOpenIndex] = useState([0, 1, 2]);
+  const [openIndex, setOpenIndex] = useState([0, 1, 2, 3]);
 
   const faqs = [
     {
@@ -20,6 +21,23 @@ const FAQ = () => {
     {
       question: "Are there steps?",
       answer: "Yes! The main entrance has 133 steps and a handrail. There is no lift and no ramp. There is no other access.",
+    },
+    {
+      question: "What about gifts?",
+      answer: (
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem', paddingBottom: '1rem' }}>
+          <p style={{ margin: 0, textAlign: 'center' }}>
+            Your presence at our wedding is the greatest gift. However, if you wish to give something, a small contribution towards our honeymoon would be much appreciated.
+          </p>
+          <QRCode
+            value="https://monzo.me/clairebicknell4"
+            size={150}
+            level="M"
+            fgColor="#1a1a1a"
+            bgColor="#fafafa"
+          />
+        </div>
+      ),
     },
   ];
 
@@ -73,7 +91,7 @@ const FAQ = () => {
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <p>{faq.answer}</p>
+                    {typeof faq.answer === 'string' ? <p>{faq.answer}</p> : faq.answer}
                   </motion.div>
                 )}
               </AnimatePresence>
