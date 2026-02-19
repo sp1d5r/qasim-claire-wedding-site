@@ -6,7 +6,7 @@ import './FAQ.css';
 const FAQ = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
-  const [openIndex, setOpenIndex] = useState([0, 1, 2, 3]);
+  const [openIndex, setOpenIndex] = useState([0, 1, 2]);
 
   const faqs = [
     {
@@ -16,10 +16,6 @@ const FAQ = () => {
     {
       question: "Is there a car park?",
       answer: "There is ample parking near the venue. The parking is less than 50 metres from the main entrance. Parking is not free. Parking is pay and display. Payment is available via cash, card & JustPark app.",
-    },
-    {
-      question: "Gift List",
-      answer: "Your love, laughter, and company at our wedding is all we need. However, if you wish to help us celebrate with a gift, a contribution towards our honeymoon will be warmly received.",
     },
     {
       question: "Are there steps?",

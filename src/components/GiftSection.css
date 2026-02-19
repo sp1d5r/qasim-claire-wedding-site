@@ -1,0 +1,93 @@
+.gift-section {
+  padding: 6rem 2rem;
+  background-color: var(--color-bg);
+}
+
+.gift-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.gift-content {
+  text-align: center;
+}
+
+.gift-content h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.gift-message {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+  margin-bottom: 3rem;
+}
+
+.qr-code-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+}
+
+.qr-code-container svg {
+  padding: 1rem;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+}
+
+.qr-label {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.gift-link {
+  font-size: 0.9375rem;
+  color: var(--color-fg);
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gift-link:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .gift-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .qr-code-container {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .gift-section {
+    padding: 3rem 1rem;
+  }
+
+  .gift-message {
+    font-size: 0.9375rem;
+  }
+
+  .qr-code-container {
+    padding: 1.5rem;
+  }
+
+  .qr-code-container svg {
+    width: 180px;
+    height: 180px;
+  }
+}
